@@ -1,12 +1,10 @@
-# What is Web3 all about?
-
 In simple terms, the idea of Web3 is to build a decentralized web.
 
 <br>
 
 If we look at todays internet, few companies (also called "Big Tech") own or have control over the most internet traffic. Facebook (now Meta), Amazon, Google and Apple to name a few. These companies often have a monopol on a certain area of the internet. Meta owns the biggest Social Media platforms, Amazon is the biggest Online Shop and Google dominates the ad and search engine market.
 
-## Cool, but why is Web3 a thing now?
+# Cool, but why is Web3 a thing now?
 
 The idea that our "free" internet being owned by a few bilionaires and being controlled by the government just doesn't sit right with people.
 
