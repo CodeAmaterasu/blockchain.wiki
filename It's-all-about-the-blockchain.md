@@ -1,5 +1,4 @@
-## What is a blockchain and how does it work?
-
+# What is a blockchain and how does it work?
 In simple terms a blockchain is a shared and immutable ledger in which transactions and assets can be tracked within the network.
 <br>
 <br>
@@ -23,7 +22,7 @@ This procedure is called mining, after the block is mined by a node, the miner r
 <br>
 After the block is verified it is being appended to the current blockchain and the process is therefore finished.
 
-### How are blocks validated?
+# How are blocks validated?
 
 Blocks are validated through the process known as mining.
 
