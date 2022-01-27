@@ -12,7 +12,7 @@ The idea that our "free" internet being owned by a few bilionaires and being con
 
 A few examples of Web3 would be the integration of Cryptocurrency as a standard option for payments in the web. In this way the government can't track payments online.
 
-Or the newly raising NFT, which would give a chance for people to own virtual assests. Even though at the moment this idea doesn't seem to be that interesting to people ;)
+Or the newly rising NFTss, which would give a chance for people to own virtual assests. Even though at the moment this idea doesn't seem to be that interesting to people ;)
 
 Another idea for Web3 would be the so called [Self-sovereign identity](https://en.wikipedia.org/wiki/Web3), in which a user on the web wouldn't have to rely on third party to asses one's identiy (OAuth).
 
